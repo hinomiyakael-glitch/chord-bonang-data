@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "version": "0b74c3cf010feb9b",
-  "count": 138,
-  "generated_at": 1796664920,
+  "version": "f248f9f646ae4ea0",
+  "count": 139,
+  "generated_at": 1796665265,
   "songs": [
     {
       "id": "Ada band - Manusia bodoh",
@@ -381,6 +381,15 @@
       "updated": 1796664920,
       "hash": "2eac2528a0a9858699bd43c3e46438fd6ec68fd6",
       "content": "DhanDixon - Terima Kasih Atas Acuhmu\n\nIntro : Am  F  C  G\n        Am  F  C  G\n\n  Am              F\nButuh waktu lama..\n       C             G\nmengumpulkan ragu\n     Am          F\ndemi secarik kertas yang penuh\n       C        G\ndengan rasa..\n\n  Am              F\nMelangkah mendekat..\n       C            G\nmencoba tuk percaya\n    Am          F\nbahwa cintaku kan\n       C       G\nbermuara..\n\n  Dm              Am\nNamun takdir berkata berbeda\n  F               E\nharapan itu runtuh seketika..\n  E7\noooh..\n\nReff :\n          F              G\nSepucuk surat telah tiba\n           C          Am\ndi atas mejamu..\n          Dm              G\nnamun kau membuangnya\n           C        C7\ntanpa membaca..\n\n          F              G\nAduh sakit hati ini\n           C          Am\nmelihat sikapmu..\n          Dm              G\nacuh tak acuh..\n          F              G\nTeramat perih hati ini\n           C          Am\nmelihat tingkahmu..\n          Dm       G    Am\nsedingin itu..\n\nInterlude : Am  F  C  G\n\n  Am              F\nSia-sia sudah..\n       C             G\nair mata yang tertahan\n     Am          F\ndemi merangkai kata yang tak pernah\n       C        G\nkau hargai..\n\n  Am              F\nAku terduduk sepi..\n       C            G\nmeratapi kebodohan\n    Am          F\nmenatap bayangmu yang kian\n       C       G\nmenjauh..\n\n  Dm              Am\nKini takdir berkata berbeda\n  F               E\nharapan itu hancur seketika..\n  E7\noooh..\n\nReff :\n          F              G\nSepucuk surat telah tiba\n           C          Am\ndi atas mejamu..\n          Dm              G\nnamun kau membuangnya\n           C        C7\ntanpa membaca..\n\n          F              G\nAduh sakit hati ini\n           C          Am\nmelihat sikapmu..\n          Dm              G\nacuh tak acuh..\n          F              G\nTeramat perih hati ini\n           C          Am\nmelihat tingkahmu..\n          Dm       G    C\nsedingin itu..\n\nOutro :\n          F              G\nDan surat itu kini tlah hancur\n           C          Am\nsama sepertiku yang kau buang..\n          Dm              G\nTerima kasih atas acuhmu\n           Am\nhari itu..\n\nAm  F  C  G  Am\n\n# Catatan: Format disesuaikan dengan standar folder songs/ (spasi chord yang rapi tanpa tanda titik dobel '..'), serta penambahan catatan kecil terkait potensi pengecekan ulang transisi chord dengan gitar."
+    },
+    {
+      "id": "DhanDixon - Terima Kasih Atas Acuhmu v2",
+      "filename": "DhanDixon - Terima Kasih Atas Acuhmu v2.txt",
+      "title": "DhanDixon - Terima Kasih Atas Acuhmu v2",
+      "artist": "DhanDixon",
+      "updated": 1796665200,
+      "hash": "a488b41ed00d66919533347a35d67d457831e02a",
+      "content": "DhanDixon - Terima Kasih Atas Acuhmu\n\nIntro:\nG   Em   C   D\n\nVerse 1:\nG            Em\nButuh waktu lama\n              C            D\nmengumpulkan ragu\n        G            Em\ndemi secarik kertas yang\n         C          D\npenuh dengan rasa\n\nG               Em\nMelangkah mendekat\n           C        D\nmencoba tuk percaya\n           G             Em\nbahwa cintaku kan bermuara\nC      D\n\nPre-Chorus:\nEm\nNamun...\n         Am           Em\ntakdir berkata berbeda\n         F               G\nharapan itu runtuh seketika\nC    D\n\nChorus:\n         G             D/F#\nSepucuk surat telah tiba\n    Em           Bm\ndi atas mejamu\n         C              G/B\nnamun kau membuangnya\n        Am         D\ntanpa membaca\n\nG\nAduh...\n      Em             C\nsakit hati ini melihat sikapmu\n         Am         D\nacuh tak acuh\nG\nTeramat...\n      Em             C\nperih hati ini melihat tingkahmu\n         Am     D\nsedingin itu\n\nVerse 2:\nG          Em\nSia-sia sudah\n      C              D\nair mata yang tertahan\n        G               Em\ndemi merangkai kata yang tak\n       C        D\npernah kau hargai\n\nG                Em\nAku terduduk sepi\n           C          D\nmeratapi kebodohan\n        G                Em\nmenatap bayangmu yang kian\n       C      D\nmenjauh\n\nPre-Chorus:\nEm\nKini...\n         Am           Em\ntakdir berkata berbeda\n         F               G\nharapan itu hancur seketika\nC    D\n\nChorus:\n         G             D/F#\nSepucuk surat telah tiba\n    Em           Bm\ndi atas mejamu\n         C              G/B\nnamun kau membuangnya\n        Am         D\ntanpa membaca\n\nG\nAduh...\n      Em             C\nsakit hati ini melihat sikapmu\n         Am         D\nacuh tak acuh\nG\nTeramat...\n      Em             C\nperih hati ini melihat tingkahmu\n         Am     D\nsedingin itu\n\nOutro:\n         G                Em\nDan surat itu kini tlah hancur\n             C                D\nsama sepertiku yang kau buang\n        G\nterima kasih\n          Em          C     D    G\natas acuhmu hari itu"
     },
     {
       "id": "Dmasiv - Cinta Ini Membunuhku",
