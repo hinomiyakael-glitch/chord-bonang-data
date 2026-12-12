@@ -1,0 +1,192 @@
+ - Chord Terimakasih Atas Acuhmu
+
+=====================================================
+  TERIMAKASIH ATAS ACUHMU  -  CHORD GITAR
+=====================================================
+Kunci dasar : G mayor (tanpa capo)
+Tempo       : +/- 63 BPM (pelan, terasa seperti 4/4)
+Gaya        : akustik, petikan (intro/verse), strumming (chorus)
+
+Chord ini dianalisis dari file mp3 contoh (kunci, nada bass, dan
+progresi per bar). Chord per bar sudah konsisten antara chorus 1 dan
+chorus 2. Penempatan chord di atas kata hanya perkiraan: pindahkan
+sedikit sesuai telinga kalau terasa kurang pas.
+
+
+-----------------------------------------------------
+  CHORD YANG DIPAKAI  (senar 6 -> 1)
+-----------------------------------------------------
+G      320003        Am7    x02010
+Em     022000        Em7    022030
+C      x32010        D      xx0232
+Bm     x24432        Dsus4  xx0233
+Am     x02210        D/F#   200232
+Bb     x13331        G/B    x20003
+Asus4  x02230        D7     xx0212
+
+Catatan: Dsus4 dan D dimainkan bergantian di bar yang sama.
+Di chorus, D boleh dimainkan D saja atau D - Dsus4 - D.
+
+
+-----------------------------------------------------
+  CARA BACA PROGRESI
+-----------------------------------------------------
+Satu bar = 4 ketukan. Tanda | memisahkan bar.
+  | G |            = G selama 1 bar penuh
+  | G D/F# |       = G 2 ketukan, D/F# 2 ketukan
+  | Em Am7 D |     = Em 2 ketukan, Am7 1 ketukan, D 1 ketukan
+
+
+-----------------------------------------------------
+  PROGRESI PER BAGIAN
+-----------------------------------------------------
+[Intro]  (4 bar)
+| G D/F# | Em7 D | Am7 | D |
+
+[Verse 1]  (8 bar, 2 bar per baris lirik)
+| G | Am7 D |
+| Em Am7 D | C D |
+| G Am7 | D/F# D |
+| Bb Em D | G |
+
+[Pre-Chorus]  (3 bar)
+| Am7 | Bm | C |
+
+[Chorus]  (14 bar)
+| Asus4 | D | G | Em |
+| Am7 | D | D G/B | G |
+| Em | Am7 | D | Am7 |
+| G Em7 | Asus4 D |
+
+[Interlude]  (2 bar)
+| D G | Em D |
+
+[Verse 2]  (8 bar)
+| C D | D G |
+| Am7 G/B | C D |
+| C | G/B G |
+| Am7 D | D |
+
+[Pre-Chorus 2]  (3 bar, sama seperti pre-chorus 1)
+| Am7 | Bm | C |
+
+[Chorus 2]  (14 bar, sama persis seperti chorus 1)
+
+[Outro]  (pelan, makin jarang, fade out)
+| D | C D |
+| G Em | Am7 D |
+| D | C G |  -> tahan G sampai habis
+
+
+-----------------------------------------------------
+  CHORD + LIRIK
+-----------------------------------------------------
+
+[Intro]
+| G D/F# | Em7 D | Am7 | D |
+
+
+[Verse 1]
+G                Am7          D
+Butuh waktu lama mengumpulkan ragu
+Em           Am7   D   C       D
+Demi secarik kertas yang penuh dengan rasa
+G         Am7       D/F#    D
+Melangkah mendekat, mencoba 'tuk percaya
+Bb    Em      D   G
+Bahwa cintaku 'kan bermuara
+
+
+[Pre-Chorus]
+Am7           Bm
+Namun, takdir berkata berbeda
+        C
+Harapan itu runtuh seketika
+
+
+[Chorus]
+Asus4         D          G       Em
+Sepucuk surat telah tiba di atas mejamu
+Em        Am7         D
+Namun kau membuangnya tanpa membaca
+D7    G/B   G                Em           Am7
+Aduhh sakit hati ini melihat sikapmu acuh tak acuh
+D             Am7              G   Em7   Asus4    D
+Teramat perih hati ini melihat tingkahmu sedingin itu
+
+
+[Interlude]
+| D G | Em D |
+
+
+[Verse 2]
+C             D             G
+Sia-sia sudah air mata yang tertahan
+Am7            G/B       C          D
+Demi merangkai kata yang tak pernah kau hargai
+C                  G/B      G
+Aku terduduk sepi, meratapi kebodohan
+Am7              D
+Menatap bayangmu yang kian menjauh
+
+
+[Pre-Chorus]
+Am7                 Bm
+Kini takdir berkata berbeda
+        C
+Harapan itu hancur seketika
+
+
+[Chorus]
+Asus4         D          G       Em
+Sepucuk surat telah tiba di atas mejamu
+Em        Am7         D
+Namun kau membuangnya tanpa membaca
+D7    G/B   G                Em           Am7
+Aduhh sakit hati ini melihat sikapmu acuh tak acuh
+D             Am7              G   Em7   Asus4    D
+Teramat perih hati ini melihat tingkahmu sedingin itu
+
+
+[Outro]
+D                C          D
+Dan surat itu... kini t'lah hancur...
+G    Em        Am7      D
+Sama sepertiku yang kau buang...
+D               C    G
+Terima kasih... atas acuhmu hari itu...   (tahan G, fade out)
+
+
+-----------------------------------------------------
+  POLA PETIKAN / STRUMMING (saran, dari ritme audio)
+-----------------------------------------------------
+Hitungan: 1 & 2 & 3 & 4 &    (D = turun, U = naik, - = lewat)
+
+Chorus (strumming) - aksen kuat di ketukan 2 dan 4, ketukan 3 kosong:
+  1  &  2  &  3  &  4  &
+  D  -  D  U  -  U  D  U
+Bagian terakhir chorus (D, Am7, G, Em7) boleh dimainkan lebih keras.
+
+Intro dan Verse (petikan, walking bass):
+  - Jempol memetik nada bass di tiap ketukan (bass berjalan, mis.
+    di intro: G - D - F# - A, lalu E - D - D - G).
+  - Jari telunjuk, tengah, manis memetik senar 3-2-1 secara
+    arpeggio di sela ketukan, paling kuat di ketukan 4 dan 1.
+  - Pakai arpeggio ini sebagai dasar, lalu samakan detailnya dengan
+    nada di mp3 contoh.
+
+Outro: petik jarang-jarang, makin pelan, G terakhir dibiarkan
+berdenting sampai habis.
+
+
+-----------------------------------------------------
+  BAGIAN YANG PERLU DICEK DENGAN TELINGA
+-----------------------------------------------------
+- Bb di bar ke-7 verse 1 ("Bahwa cintaku 'kan bermuara") terdeteksi
+  jelas, tapi mungkin perlu kamu cek apakah kamu mau memainkannya
+  sebagai Bb atau menggantinya dengan Em.
+- G/B atau Bm di verse 2 (bar ketiga dan keenam): terdengar sebagai
+  nada bass B. G/B lebih aman.
+- Asus4 di awal chorus boleh diganti A biasa.
+- Verse 2 tidak persis sama dengan verse 1 secara harmoni, jadi
+  jangan disamakan.
