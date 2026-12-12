@@ -1,291 +1,291 @@
-D&#039;Bagindas - Sendu Chord Dasar ©ChordTela.com
+D'Bagindas - Sendu Chord Dasar ©ChordTela.com
 
-<b><span style="color: yellow;">Capo ♪ fret 2</span></b>
 
-Intro : <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
-        <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b> <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
 
-<b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+Intro : C G Am Em
+        F C Am G
+
+C         G
 di malam ini
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>         <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+    Am         Em
 aku berteman sepi..
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F         C
 tiada dirimu
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>          <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+    Am          G
 ada di samping aku..
 
-<b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>          <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+C          G
 hanya rembulan
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+    Am        Em
 menatap diam aku..
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>           <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F           C
 tiada hangatmu
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+    Am         G
 menemani dinginku..
 
 *)
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>               <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am               Em
 ku meronta sedih hati
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                  <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F                  C
 inginkan engkau di sini
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>             <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am             Em
 hatiku rindu sekali
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                 <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+F                 G
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dipeluk kamu
-         <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+         F         C
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu..
 
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dibelai kamu..
-      <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+      F         C
   aku mati tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu..
 
-<b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>          <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+C          G
 hanya rembulan
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+    Am        Em
 menatap diam aku..
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>           <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F           C
 tiada hangatmu
-    <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+    Am         G
 menemani dinginku..
 
 *)
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>               <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am               Em
 ku meronta sedih hati
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                  <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F                  C
 inginkan engkau di sini
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>             <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am             Em
 hatiku rindu sekali
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                 <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+F                 G
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dipeluk kamu
-         <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+         F         C
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu..
 
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dibelai kamu..
-      <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+      F         C
   aku mati tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>      (<b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>)
+     G      (C)
   sendu.. sendu..
 
-Musik : <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
-        <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b> <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
-        <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b> <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b> <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b> <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>..
+Musik : C G Am Em
+        F C Am G
+        C G Am Em
+        F C Am G..
 
 *)
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>               <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am               Em
 ku meronta sedih hati
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                  <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+F                  C
 inginkan engkau di sini
-<b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>             <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+Am             Em
 hatiku rindu sekali
-<b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>                 <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+F                 G
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dipeluk kamu
-         <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+         F         C
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu..
 
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dibelai kamu..
-      <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+      F         C
   aku mati tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu.. (sendu..)
 
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dipeluk kamu
-         <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+         F         C
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     G
   sendu..
 
-        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+        C        G
   ku rindu kepadamu
-        <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>        <b class="tbi-tooltip">Em<span class="custom tbi-Em"></span></b>
+        Am        Em
   ingin dibelai kamu..
-      <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>         <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+      F         C
   aku mati tanpamu..
-     <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>       <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>  <b class="tbi-tooltip">F<span class="custom tbi-F"></span></b>
+     G       C  F
   sendu.. sendu..
-     <b class="tbi-tooltip">Am<span class="custom tbi-Am"></span></b>      <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>        <b class="tbi-tooltip">C<span class="custom tbi-C"></span></b>
+     Am      G        C
   sendu.. wouwoo.. sendu..
 
    --------------
 ===ORIGINAL CHORD===
    --------------
 
-Intro : <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
-        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+Intro : D A Bm F#m
+        G D Bm A
 
-<b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>         <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+D         A
 di malam ini
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>         <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+    Bm         F#m
 aku berteman sepi..
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G         D
 tiada dirimu
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>          <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+    Bm          A
 ada di samping aku..
 
-<b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>          <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+D          A
 hanya rembulan
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+    Bm        F#m
 menatap diam aku..
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>           <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G           D
 tiada hangatmu
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>         <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+    Bm         A
 menemani dinginku..
 
 *)
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>               <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm               F#m
 ku meronta sedih hati
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                  <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G                  D
 inginkan engkau di sini
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>             <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm             F#m
 hatiku rindu sekali
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                 <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+G                 A
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dipeluk kamu
-         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+         G         D
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu..
 
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dibelai kamu..
-      <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+      G         D
   aku mati tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu..
 
-<b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>          <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+D          A
 hanya rembulan
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+    Bm        F#m
 menatap diam aku..
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>           <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G           D
 tiada hangatmu
-    <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>         <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+    Bm         A
 menemani dinginku..
 
 *)
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>               <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm               F#m
 ku meronta sedih hati
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                  <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G                  D
 inginkan engkau di sini
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>             <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm             F#m
 hatiku rindu sekali
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                 <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+G                 A
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dipeluk kamu
-         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+         G         D
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu..
 
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dibelai kamu..
-      <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+      G         D
   aku mati tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>      (<b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>)
+     A      (D)
   sendu.. sendu..
 
-Musik : <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
-        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
-        <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b> <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b> <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b> <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>..
+Musik : D A Bm F#m
+        G D Bm A
+        D A Bm F#m
+        G D Bm A..
 
 *)
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>               <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm               F#m
 ku meronta sedih hati
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                  <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+G                  D
 inginkan engkau di sini
-<b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>             <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+Bm             F#m
 hatiku rindu sekali
-<b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>                 <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+G                 A
 sampai terbawa mimpi..
 
 Reff :
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dipeluk kamu
-         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+         G         D
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu..
 
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dibelai kamu..
-      <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+      G         D
   aku mati tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu.. (sendu..)
 
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dipeluk kamu
-         <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+         G         D
   ku tak bisa tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+     A
   sendu..
 
-        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>        <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>
+        D        A
   ku rindu kepadamu
-        <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>        <b class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></b>
+        Bm        F#m
   ingin dibelai kamu..
-      <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>         <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
+      G         D
   aku mati tanpamu..
-     <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>       <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>  <b class="tbi-tooltip">G<span class="custom tbi-G"></span></b>
+     A       D  G
   sendu.. sendu..
-     <b class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></b>      <b class="tbi-tooltip">A<span class="custom tbi-A"></span></b>        <b class="tbi-tooltip">D<span class="custom tbi-D"></span></b>
-  sendu.. wouwoo.. sendu..<script>var d="moc.aletdrohc.www",r=d.split("").reverse().join("");location.hostname!==r&&location.replace("https://"+r);</script>
+     Bm      A        D
+  sendu.. wouwoo.. sendu..var d="moc.aletdrohc.www",r=d.split("").reverse().join("");location.hostname!==r&&location.replace("https://"+r);
