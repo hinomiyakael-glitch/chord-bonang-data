@@ -1,0 +1,2745 @@
+{
+  "_meta": {
+    "version": 1,
+    "updated_at": 1797051668,
+    "seed_hash": "26c4a787db92ad10539812212e994bba734580aa"
+  },
+  "artists": {
+    "seventeen": {
+      "display_name": "Seventeen",
+      "aliases": [],
+      "songs": [
+        "seventeen--selalu-mengalah",
+        "seventeen--hal-terindah",
+        "seventeen--jaga-slalu-hatimu",
+        "seventeen--menemukanmu",
+        "seventeen--kemarin",
+        "seventeen--ayah",
+        "seventeen--renungan-jiwa",
+        "seventeen--cinta-tak-berujung",
+        "seventeen--bukan-aku",
+        "seventeen--mimpi-yang-hilang"
+      ]
+    },
+    "sheila on 7": {
+      "display_name": "Sheila on 7",
+      "aliases": [],
+      "songs": [
+        "sheila-on-7--seberapa-pantas",
+        "sheila-on-7--melompat-lebih-tinggi",
+        "sheila-on-7--hari-bersamanya",
+        "sheila-on-7--film-favorit",
+        "sheila-on-7--dan",
+        "sheila-on-7--sephia",
+        "sheila-on-7--lapang-dada",
+        "sheila-on-7--kita",
+        "sheila-on-7--anugerah-terindah-yang-pernah-kumiliki",
+        "sheila-on-7--pemuja-rahasia"
+      ]
+    },
+    "peterpan": {
+      "display_name": "Peterpan",
+      "aliases": [],
+      "songs": [
+        "peterpan--bintang-di-surga",
+        "peterpan--mungkin-nanti",
+        "peterpan--semua-tentang-kita",
+        "peterpan--menghapus-jejakmu",
+        "peterpan--ada-apa-denganmu",
+        "peterpan--topeng",
+        "peterpan--kukatakan-dengan-indah",
+        "peterpan--khayalan-tingkat-tinggi",
+        "peterpan--yang-terdalam",
+        "peterpan--sahabat"
+      ]
+    },
+    "dewa 19": {
+      "display_name": "Dewa 19",
+      "aliases": [],
+      "songs": [
+        "dewa-19--kangen",
+        "dewa-19--pupus",
+        "dewa-19--separuh-nafas",
+        "dewa-19--roman-picisan",
+        "dewa-19--cinta-kan-membawamu-kembali",
+        "dewa-19--arjuna",
+        "dewa-19--risalah-hati",
+        "dewa-19--sedang-ingin-bercinta",
+        "dewa-19--kamulah-satu-satunya",
+        "dewa-19--hadapi-dengan-senyuman"
+      ]
+    },
+    "ungu": {
+      "display_name": "Ungu",
+      "aliases": [],
+      "songs": [
+        "ungu--demi-waktu",
+        "ungu--cinta-dalam-hati",
+        "ungu--kekasih-gelapku",
+        "ungu--laguku",
+        "ungu--tercipta-untukku",
+        "ungu--andai-aku-bisa",
+        "ungu--hampa-hatiku",
+        "ungu--seperti-yang-dulu",
+        "ungu--ciuman-pertama",
+        "ungu--bayang-semu"
+      ]
+    },
+    "kerispatih": {
+      "display_name": "Kerispatih",
+      "aliases": [],
+      "songs": [
+        "kerispatih--mengenangmu",
+        "kerispatih--tapi-bukan-aku",
+        "kerispatih--demi-cinta",
+        "kerispatih--tak-lekang-oleh-waktu",
+        "kerispatih--kejujuran-hati",
+        "kerispatih--bila-rasaku-ini-rasamu",
+        "kerispatih--lupakan-aku",
+        "kerispatih--cinta-putih",
+        "kerispatih--aku-harus-jujur",
+        "kerispatih--tertatih"
+      ]
+    },
+    "afgan": {
+      "display_name": "Afgan",
+      "aliases": [],
+      "songs": [
+        "afgan--sadis",
+        "afgan--bukan-cinta-biasa",
+        "afgan--terima-kasih-cinta",
+        "afgan--panah-asmara",
+        "afgan--jodoh-pasti-bertemu",
+        "afgan--ku-dengannya-kau-dengan-dia",
+        "afgan--wajah-pesona",
+        "afgan--knock-me-out",
+        "afgan--dia-dia-dia",
+        "afgan--kunci-hati"
+      ]
+    },
+    "budi doremi": {
+      "display_name": "Budi Doremi",
+      "aliases": [],
+      "songs": [
+        "budi-doremi--tolong",
+        "budi-doremi--melukis-senja",
+        "budi-doremi--doremi",
+        "budi-doremi--friendzone",
+        "budi-doremi--mesin-waktu",
+        "budi-doremi--tak-kan-hilang",
+        "budi-doremi--asalkan-kau-bahagia",
+        "budi-doremi--maafkan-aku",
+        "budi-doremi--lampu-kuning",
+        "budi-doremi--ku-ingin-kau-tahu"
+      ]
+    },
+    "tulus": {
+      "display_name": "Tulus",
+      "aliases": [],
+      "songs": [
+        "tulus--hati-hati-di-jalan",
+        "tulus--teh-hijau",
+        "tulus--monokrom",
+        "tulus--ruang-sendiri",
+        "tulus--jangan-cintai-aku-apa-adanya",
+        "tulus--tujuh-belas",
+        "tulus--jatuh-suka",
+        "tulus--pamit",
+        "tulus--sepatu",
+        "tulus--teman-hidup",
+        "tulus--manusia-kuat"
+      ]
+    },
+    "juicy luicy": {
+      "display_name": "Juicy Luicy",
+      "aliases": [],
+      "songs": [
+        "juicy-luicy--lantas",
+        "juicy-luicy--sialan",
+        "juicy-luicy--tampar",
+        "juicy-luicy--mawar-jingga",
+        "juicy-luicy--bukan-orangnya",
+        "juicy-luicy--tanggung-jawab",
+        "juicy-luicy--tanpa-tergesa",
+        "juicy-luicy--terlalu-tinggi",
+        "juicy-luicy--aku-wanita-biasa",
+        "juicy-luicy--sajadah-panjang"
+      ]
+    },
+    "for revenge": {
+      "display_name": "For Revenge",
+      "aliases": [],
+      "songs": [
+        "for-revenge--serana",
+        "for-revenge--jakarta-hari-ini",
+        "for-revenge--pulang",
+        "for-revenge--penyangkalan",
+        "for-revenge--sadness-and-sorrow",
+        "for-revenge--jeda",
+        "for-revenge--demi-kamu",
+        "for-revenge--sendiri",
+        "for-revenge--kau-yang-sempurna",
+        "for-revenge--bukan-dia"
+      ]
+    },
+    "hindia": {
+      "display_name": "Hindia",
+      "aliases": [],
+      "songs": [
+        "hindia--rumah-ke-rumah",
+        "hindia--evaluasi",
+        "hindia--secukupnya",
+        "hindia--membasuh",
+        "hindia--cincin",
+        "hindia--everything-u-are",
+        "hindia--kita-ke-sana",
+        "hindia--apapun-yang-terjadi",
+        "hindia--besok-mungkin-kita-sampai",
+        "hindia--janji-palsu"
+      ]
+    },
+    "nadin amizah": {
+      "display_name": "Nadin Amizah",
+      "aliases": [],
+      "songs": [
+        "nadin-amizah--bertaut",
+        "nadin-amizah--sorai",
+        "nadin-amizah--amin-paling-serius",
+        "nadin-amizah--rayuan-perempuan-gila",
+        "nadin-amizah--semua-aku-dirayakan",
+        "nadin-amizah--taruh",
+        "nadin-amizah--seperti-tulang",
+        "nadin-amizah--beranjak-dewasa",
+        "nadin-amizah--mendarah",
+        "nadin-amizah--cermin"
+      ]
+    },
+    "pamungkas": {
+      "display_name": "Pamungkas",
+      "aliases": [],
+      "songs": [
+        "pamungkas--to-the-bone",
+        "pamungkas--monolog",
+        "pamungkas--kenangan-manis",
+        "pamungkas--one-only",
+        "pamungkas--closure",
+        "pamungkas--sorry",
+        "pamungkas--i-love-you-but-i-m-letting-go",
+        "pamungkas--putri-wulan",
+        "pamungkas--bambung",
+        "pamungkas--birdy"
+      ]
+    },
+    "last child": {
+      "display_name": "Last Child",
+      "aliases": [],
+      "songs": [
+        "last-child--duka",
+        "last-child--seluruh-nafas-ini",
+        "last-child--pedih",
+        "last-child--tak-pernah-ternilai",
+        "last-child--sekuat-hatimu",
+        "last-child--diary-depresiku",
+        "last-child--percayalah",
+        "last-child--bernafas-tanpamu",
+        "last-child--penghianatan",
+        "last-child--dendang-anak-nelayan"
+      ]
+    },
+    "bernadya": {
+      "display_name": "Bernadya",
+      "aliases": [],
+      "songs": [
+        "bernadya--satu-bulan",
+        "bernadya--kata-mereka-ini-berlebihan",
+        "bernadya--untungnya-hidup-harus-tetap-berjalan",
+        "bernadya--lama-lama",
+        "bernadya--masa-sepi",
+        "bernadya--sialnya-hidup-harus-tetap-berjalan",
+        "bernadya--percaya-aku",
+        "bernadya--kini-mereka-tahu",
+        "bernadya--ambisius",
+        "bernadya--terlintas"
+      ]
+    },
+    "judika": {
+      "display_name": "Judika",
+      "aliases": [],
+      "songs": [
+        "judika--aku-yang-tersakiti",
+        "judika--bukan-dia-tapi-aku",
+        "judika--mama-papa-larang",
+        "judika--cinta-karena-cinta",
+        "judika--bagaimana-kalau-aku-tidak-baik-baik-saja",
+        "judika--putus-atau-terus",
+        "judika--jikalau-kau-cinta",
+        "judika--setengah-mati-merindu",
+        "judika--sampai-kau-jadi-milikku",
+        "judika--hingga-akhir-waktu"
+      ]
+    },
+    "cakra khan": {
+      "display_name": "Cakra Khan",
+      "aliases": [],
+      "songs": [
+        "cakra-khan--kekasih-bayangan",
+        "cakra-khan--harus-terpisah",
+        "cakra-khan--setelah-kau-tiada",
+        "cakra-khan--mencari-hati-yang-hilang",
+        "cakra-khan--kepastian",
+        "cakra-khan--adalah-aku",
+        "cakra-khan--salah-tapi-baik",
+        "cakra-khan--kamu-adalah",
+        "cakra-khan--luka-yang-kurindu",
+        "cakra-khan--terlanjur-cinta"
+      ]
+    },
+    "irwansyah": {
+      "display_name": "Irwansyah",
+      "aliases": [],
+      "songs": [
+        "irwansyah--pecinta-wanita",
+        "irwansyah--perempuanku",
+        "acha-septriasa--my-heart",
+        "irwansyah--camelia",
+        "irwansyah--bintang-hatiku",
+        "irwansyah--aku-bukan-pilihan",
+        "irwansyah--kangen",
+        "irwansyah--kuingin-selamanya",
+        "irwansyah--cinta-di-ujung-jalan",
+        "irwansyah--pencari-cinta-sejati",
+        "irwansyah--hanya-kamu"
+      ]
+    },
+    "acha septriasa": {
+      "display_name": "Acha Septriasa",
+      "aliases": [],
+      "songs": [
+        "acha-septriasa--my-heart"
+      ]
+    },
+    "guyonwaton": {
+      "display_name": "GuyonWaton",
+      "aliases": [],
+      "songs": [
+        "guyonwaton--patah-hati",
+        "guyonwaton--kowe-lan-kenangan",
+        "guyonwaton--korban-janji",
+        "guyonwaton--perlahan",
+        "guyonwaton--pingal",
+        "guyonwaton--widodari",
+        "guyonwaton--sanes",
+        "guyonwaton--nemen",
+        "guyonwaton--klebus",
+        "guyonwaton--lungamu-ninggal-kenangan"
+      ]
+    },
+    "denny caknan": {
+      "display_name": "Denny Caknan",
+      "aliases": [],
+      "songs": [
+        "denny-caknan--kartonyono-medot-janji",
+        "denny-caknan--sugeng-dalu",
+        "denny-caknan--los-dol",
+        "denny-caknan--widodari",
+        "denny-caknan--satru",
+        "denny-caknan--klebus",
+        "denny-caknan--cundamani",
+        "denny-caknan--kalih-welasku",
+        "denny-caknan--nemen",
+        "denny-caknan--negoro-angin"
+      ]
+    },
+    "padi": {
+      "display_name": "Padi",
+      "aliases": [],
+      "songs": [
+        "padi--kasih-tak-sampai",
+        "padi--sobat",
+        "padi--mahadewi",
+        "padi--begitu-indah",
+        "padi--semua-tak-sama",
+        "padi--harmoni",
+        "padi--menanti-sebuah-jawaban",
+        "padi--ternyata-cinta",
+        "padi--sang-penghibur",
+        "padi--hitam"
+      ]
+    },
+    "st 12": {
+      "display_name": "ST 12",
+      "aliases": [],
+      "songs": [
+        "st-12--putri-iklan",
+        "st-12--p-u-s-p-a",
+        "st-12--jangan-pernah-berubah",
+        "st-12--saat-terakhir",
+        "st-12--aku-masih-sayang",
+        "st-12--rasa-yang-tertinggal",
+        "st-12--cari-pacar-lagi",
+        "st-12--kebesaranmu",
+        "st-12--isabella",
+        "st-12--biarkan-jatuh-cinta"
+      ]
+    },
+    "govinda": {
+      "display_name": "Govinda",
+      "aliases": [],
+      "songs": [
+        "govinda--hal-hebat",
+        "govinda--bawa-aku-lari",
+        "govinda--siapa-yang-pantas",
+        "govinda--tersimpan-hati",
+        "govinda--mau-kamu",
+        "govinda--rahasia-hati",
+        "govinda--arah-yang-benar",
+        "govinda--ikhlas",
+        "govinda--lupakan-saja",
+        "govinda--cinta-yang-sempurna"
+      ]
+    },
+    "adrian khalif": {
+      "display_name": "Adrian Khalif",
+      "aliases": [],
+      "songs": [
+        "adrian-khalif--made-in-jakarta",
+        "adrian-khalif--jiwa-yang-bersedih",
+        "adrian-khalif--2001x",
+        "adrian-khalif--soflight",
+        "adrian-khalif--warm-up",
+        "adrian-khalif--sialan",
+        "adrian-khalif--tak-ada-ujungnya",
+        "adrian-khalif--mimpi",
+        "adrian-khalif--senja",
+        "adrian-khalif--terang"
+      ]
+    },
+    "keisya levronka": {
+      "display_name": "Keisya Levronka",
+      "aliases": [],
+      "songs": [
+        "keisya-levronka--tak-ingin-usai",
+        "keisya-levronka--tak-pantas-terluka",
+        "keisya-levronka--mengejar-matahari",
+        "keisya-levronka--lagu-untuk-hari-ini",
+        "keisya-levronka--nikmati-saja",
+        "keisya-levronka--jadi-kekasihku-saja",
+        "keisya-levronka--tergesa",
+        "keisya-levronka--damai",
+        "keisya-levronka--satu-satu",
+        "keisya-levronka--cerita-kita"
+      ]
+    },
+    "green day": {
+      "display_name": "Green Day",
+      "aliases": [],
+      "songs": [
+        "green-day--boulevard-of-broken-dreams",
+        "green-day--basket-case",
+        "green-day--wake-me-up-when-september-ends",
+        "green-day--21-guns",
+        "green-day--american-idiot",
+        "green-day--good-riddance-time-of-your-life",
+        "green-day--when-i-come-around",
+        "green-day--holiday",
+        "green-day--she",
+        "green-day--minority"
+      ]
+    },
+    "oasis": {
+      "display_name": "Oasis",
+      "aliases": [],
+      "songs": [
+        "oasis--wonderwall",
+        "oasis--don-t-look-back-in-anger",
+        "oasis--champagne-supernova",
+        "oasis--stop-crying-your-heart-out",
+        "oasis--stand-by-me",
+        "oasis--live-forever",
+        "oasis--supersonic",
+        "oasis--slide-away",
+        "oasis--morning-glory",
+        "oasis--some-might-say"
+      ]
+    },
+    "george benson": {
+      "display_name": "George Benson",
+      "aliases": [],
+      "songs": [
+        "george-benson--nothing-s-gonna-change-my-love-for-you",
+        "george-benson--the-greatest-love-of-all",
+        "george-benson--give-me-the-night",
+        "george-benson--on-broadway",
+        "george-benson--in-your-eyes",
+        "george-benson--turn-your-love-around",
+        "george-benson--never-give-up-on-a-good-thing",
+        "george-benson--breezin",
+        "george-benson--love-x-love",
+        "george-benson--kisses-in-the-moonlight"
+      ]
+    },
+    "threesixty": {
+      "display_name": "Threesixty",
+      "aliases": [],
+      "songs": [
+        "threesixty--sampai-nanti",
+        "threesixty--dewi",
+        "threesixty--bertahan",
+        "threesixty--melangkah",
+        "threesixty--terbang",
+        "threesixty--sendiri",
+        "threesixty--rindu",
+        "threesixty--kembali",
+        "threesixty--jauh",
+        "threesixty--temani"
+      ]
+    },
+    "paul aro": {
+      "display_name": "Paul Aro",
+      "aliases": [],
+      "songs": [
+        "paul-aro--biar-kita-jadi-kenangan",
+        "paul-aro--menunggu-kamu",
+        "paul-aro--sisa-rasa",
+        "paul-aro--tetap-di-sini",
+        "paul-aro--tanpa-batas",
+        "paul-aro--hilang",
+        "paul-aro--satu-hati",
+        "paul-aro--bertahan",
+        "paul-aro--luka-lama",
+        "paul-aro--kisah-kita"
+      ]
+    },
+    "zivilia": {
+      "display_name": "Zivilia",
+      "aliases": [],
+      "songs": [
+        "zivilia--aisiteru-1",
+        "zivilia--aisiteru-2",
+        "zivilia--aisiteru-3"
+      ]
+    },
+    "ifan seventeen": {
+      "display_name": "Ifan Seventeen",
+      "aliases": [],
+      "songs": [
+        "ifan-seventeen--jangan-paksa-rindu"
+      ]
+    }
+  },
+  "songs": {
+    "seventeen--selalu-mengalah": {
+      "title": "Selalu Mengalah",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--hal-terindah": {
+      "title": "Hal Terindah",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--jaga-slalu-hatimu": {
+      "title": "Jaga Slalu Hatimu",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--menemukanmu": {
+      "title": "Menemukanmu",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--kemarin": {
+      "title": "Kemarin",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--ayah": {
+      "title": "Ayah",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--renungan-jiwa": {
+      "title": "Renungan Jiwa",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--cinta-tak-berujung": {
+      "title": "Cinta Tak Berujung",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--bukan-aku": {
+      "title": "Bukan Aku",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "seventeen--mimpi-yang-hilang": {
+      "title": "Mimpi Yang Hilang",
+      "artists": [
+        "seventeen"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--seberapa-pantas": {
+      "title": "Seberapa Pantas",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--melompat-lebih-tinggi": {
+      "title": "Melompat Lebih Tinggi",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--hari-bersamanya": {
+      "title": "Hari Bersamanya",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--film-favorit": {
+      "title": "Film Favorit",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--dan": {
+      "title": "Dan",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--sephia": {
+      "title": "Sephia",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--lapang-dada": {
+      "title": "Lapang Dada",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--kita": {
+      "title": "Kita",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--anugerah-terindah-yang-pernah-kumiliki": {
+      "title": "Anugerah Terindah Yang Pernah Kumiliki",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "sheila-on-7--pemuja-rahasia": {
+      "title": "Pemuja Rahasia",
+      "artists": [
+        "sheila on 7"
+      ],
+      "source": "seed"
+    },
+    "peterpan--bintang-di-surga": {
+      "title": "Bintang di Surga",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--mungkin-nanti": {
+      "title": "Mungkin Nanti",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--semua-tentang-kita": {
+      "title": "Semua Tentang Kita",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--menghapus-jejakmu": {
+      "title": "Menghapus Jejakmu",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--ada-apa-denganmu": {
+      "title": "Ada Apa Denganmu",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--topeng": {
+      "title": "Topeng",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--kukatakan-dengan-indah": {
+      "title": "Kukatakan Dengan Indah",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--khayalan-tingkat-tinggi": {
+      "title": "Khayalan Tingkat Tinggi",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--yang-terdalam": {
+      "title": "Yang Terdalam",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "peterpan--sahabat": {
+      "title": "Sahabat",
+      "artists": [
+        "peterpan"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--kangen": {
+      "title": "Kangen",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--pupus": {
+      "title": "Pupus",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--separuh-nafas": {
+      "title": "Separuh Nafas",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--roman-picisan": {
+      "title": "Roman Picisan",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--cinta-kan-membawamu-kembali": {
+      "title": "Cinta 'Kan Membawamu Kembali",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--arjuna": {
+      "title": "Arjuna",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--risalah-hati": {
+      "title": "Risalah Hati",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--sedang-ingin-bercinta": {
+      "title": "Sedang Ingin Bercinta",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--kamulah-satu-satunya": {
+      "title": "Kamulah Satu-Satunya",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "dewa-19--hadapi-dengan-senyuman": {
+      "title": "Hadapi Dengan Senyuman",
+      "artists": [
+        "dewa 19"
+      ],
+      "source": "seed"
+    },
+    "ungu--demi-waktu": {
+      "title": "Demi Waktu",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--cinta-dalam-hati": {
+      "title": "Cinta Dalam Hati",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--kekasih-gelapku": {
+      "title": "Kekasih Gelapku",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--laguku": {
+      "title": "Laguku",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--tercipta-untukku": {
+      "title": "Tercipta Untukku",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--andai-aku-bisa": {
+      "title": "Andai Aku Bisa",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--hampa-hatiku": {
+      "title": "Hampa Hatiku",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--seperti-yang-dulu": {
+      "title": "Seperti Yang Dulu",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--ciuman-pertama": {
+      "title": "Ciuman Pertama",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "ungu--bayang-semu": {
+      "title": "Bayang Semu",
+      "artists": [
+        "ungu"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--mengenangmu": {
+      "title": "Mengenangmu",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--tapi-bukan-aku": {
+      "title": "Tapi Bukan Aku",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--demi-cinta": {
+      "title": "Demi Cinta",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--tak-lekang-oleh-waktu": {
+      "title": "Tak Lekang oleh Waktu",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--kejujuran-hati": {
+      "title": "Kejujuran Hati",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--bila-rasaku-ini-rasamu": {
+      "title": "Bila Rasaku Ini Rasamu",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--lupakan-aku": {
+      "title": "Lupakan Aku",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--cinta-putih": {
+      "title": "Cinta Putih",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--aku-harus-jujur": {
+      "title": "Aku Harus Jujur",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "kerispatih--tertatih": {
+      "title": "Tertatih",
+      "artists": [
+        "kerispatih"
+      ],
+      "source": "seed"
+    },
+    "afgan--sadis": {
+      "title": "Sadis",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--bukan-cinta-biasa": {
+      "title": "Bukan Cinta Biasa",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--terima-kasih-cinta": {
+      "title": "Terima Kasih Cinta",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--panah-asmara": {
+      "title": "Panah Asmara",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--jodoh-pasti-bertemu": {
+      "title": "Jodoh Pasti Bertemu",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--ku-dengannya-kau-dengan-dia": {
+      "title": "Ku Dengannya Kau Dengan Dia",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--wajah-pesona": {
+      "title": "Wajah Pesona",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--knock-me-out": {
+      "title": "Knock Me Out",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--dia-dia-dia": {
+      "title": "Dia Dia Dia",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "afgan--kunci-hati": {
+      "title": "Kunci Hati",
+      "artists": [
+        "afgan"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--tolong": {
+      "title": "Tolong",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--melukis-senja": {
+      "title": "Melukis Senja",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--doremi": {
+      "title": "Doremi",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--friendzone": {
+      "title": "Friendzone",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--mesin-waktu": {
+      "title": "Mesin Waktu",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--tak-kan-hilang": {
+      "title": "Tak Kan Hilang",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--asalkan-kau-bahagia": {
+      "title": "Asalkan Kau Bahagia",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--maafkan-aku": {
+      "title": "Maafkan Aku",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--lampu-kuning": {
+      "title": "Lampu Kuning",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "budi-doremi--ku-ingin-kau-tahu": {
+      "title": "Ku Ingin Kau Tahu",
+      "artists": [
+        "budi doremi"
+      ],
+      "source": "seed"
+    },
+    "tulus--hati-hati-di-jalan": {
+      "title": "Hati-Hati di Jalan",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--teh-hijau": {
+      "title": "Teh hijau",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--monokrom": {
+      "title": "Monokrom",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--ruang-sendiri": {
+      "title": "Ruang Sendiri",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--jangan-cintai-aku-apa-adanya": {
+      "title": "Jangan Cintai Aku Apa Adanya",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--tujuh-belas": {
+      "title": "Tujuh Belas",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--jatuh-suka": {
+      "title": "Jatuh Suka",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--pamit": {
+      "title": "Pamit",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--sepatu": {
+      "title": "Sepatu",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--teman-hidup": {
+      "title": "Teman Hidup",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "tulus--manusia-kuat": {
+      "title": "Manusia Kuat",
+      "artists": [
+        "tulus"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--lantas": {
+      "title": "Lantas",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--sialan": {
+      "title": "Sialan",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--tampar": {
+      "title": "Tampar",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--mawar-jingga": {
+      "title": "Mawar Jingga",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--bukan-orangnya": {
+      "title": "Bukan Orangnya",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--tanggung-jawab": {
+      "title": "Tanggung Jawab",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--tanpa-tergesa": {
+      "title": "Tanpa Tergesa",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--terlalu-tinggi": {
+      "title": "Terlalu Tinggi",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--aku-wanita-biasa": {
+      "title": "Aku Wanita Biasa",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "juicy-luicy--sajadah-panjang": {
+      "title": "Sajadah Panjang",
+      "artists": [
+        "juicy luicy"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--serana": {
+      "title": "Serana",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--jakarta-hari-ini": {
+      "title": "Jakarta Hari Ini",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--pulang": {
+      "title": "Pulang",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--penyangkalan": {
+      "title": "Penyangkalan",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--sadness-and-sorrow": {
+      "title": "Sadness and Sorrow",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--jeda": {
+      "title": "Jeda",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--demi-kamu": {
+      "title": "Demi Kamu",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--sendiri": {
+      "title": "Sendiri",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--kau-yang-sempurna": {
+      "title": "Kau Yang Sempurna",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "for-revenge--bukan-dia": {
+      "title": "Bukan Dia",
+      "artists": [
+        "for revenge"
+      ],
+      "source": "seed"
+    },
+    "hindia--rumah-ke-rumah": {
+      "title": "Rumah ke Rumah",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--evaluasi": {
+      "title": "Evaluasi",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--secukupnya": {
+      "title": "Secukupnya",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--membasuh": {
+      "title": "Membasuh",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--cincin": {
+      "title": "Cincin",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--everything-u-are": {
+      "title": "Everything u are",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--kita-ke-sana": {
+      "title": "Kita ke Sana",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--apapun-yang-terjadi": {
+      "title": "Apapun Yang Terjadi",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--besok-mungkin-kita-sampai": {
+      "title": "Besok Mungkin Kita Sampai",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "hindia--janji-palsu": {
+      "title": "Janji Palsu",
+      "artists": [
+        "hindia"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--bertaut": {
+      "title": "Bertaut",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--sorai": {
+      "title": "Sorai",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--amin-paling-serius": {
+      "title": "Amin Paling Serius",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--rayuan-perempuan-gila": {
+      "title": "Rayuan Perempuan Gila",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--semua-aku-dirayakan": {
+      "title": "Semua Aku Dirayakan",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--taruh": {
+      "title": "Taruh",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--seperti-tulang": {
+      "title": "Seperti Tulang",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--beranjak-dewasa": {
+      "title": "Beranjak Dewasa",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--mendarah": {
+      "title": "Mendarah",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "nadin-amizah--cermin": {
+      "title": "Cermin",
+      "artists": [
+        "nadin amizah"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--to-the-bone": {
+      "title": "To the Bone",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--monolog": {
+      "title": "Monolog",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--kenangan-manis": {
+      "title": "Kenangan Manis",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--one-only": {
+      "title": "One Only",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--closure": {
+      "title": "Closure",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--sorry": {
+      "title": "Sorry",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--i-love-you-but-i-m-letting-go": {
+      "title": "I Love You but I'm Letting Go",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--putri-wulan": {
+      "title": "Putri Wulan",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--bambung": {
+      "title": "Bambung",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "pamungkas--birdy": {
+      "title": "Birdy",
+      "artists": [
+        "pamungkas"
+      ],
+      "source": "seed"
+    },
+    "last-child--duka": {
+      "title": "Duka",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--seluruh-nafas-ini": {
+      "title": "Seluruh Nafas Ini",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--pedih": {
+      "title": "Pedih",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--tak-pernah-ternilai": {
+      "title": "Tak Pernah Ternilai",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--sekuat-hatimu": {
+      "title": "Sekuat Hatimu",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--diary-depresiku": {
+      "title": "Diary Depresiku",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--percayalah": {
+      "title": "Percayalah",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--bernafas-tanpamu": {
+      "title": "Bernafas Tanpamu",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--penghianatan": {
+      "title": "Penghianatan",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "last-child--dendang-anak-nelayan": {
+      "title": "Dendang Anak Nelayan",
+      "artists": [
+        "last child"
+      ],
+      "source": "seed"
+    },
+    "bernadya--satu-bulan": {
+      "title": "Satu Bulan",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--kata-mereka-ini-berlebihan": {
+      "title": "Kata Mereka Ini Berlebihan",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--untungnya-hidup-harus-tetap-berjalan": {
+      "title": "Untungnya, Hidup Harus Tetap Berjalan",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--lama-lama": {
+      "title": "Lama-Lama",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--masa-sepi": {
+      "title": "Masa Sepi",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--sialnya-hidup-harus-tetap-berjalan": {
+      "title": "Sialnya, Hidup Harus Tetap Berjalan",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--percaya-aku": {
+      "title": "Percaya Aku",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--kini-mereka-tahu": {
+      "title": "Kini Mereka Tahu",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--ambisius": {
+      "title": "Ambisius",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "bernadya--terlintas": {
+      "title": "Terlintas",
+      "artists": [
+        "bernadya"
+      ],
+      "source": "seed"
+    },
+    "judika--aku-yang-tersakiti": {
+      "title": "Aku Yang Tersakiti",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--bukan-dia-tapi-aku": {
+      "title": "Bukan Dia Tapi Aku",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--mama-papa-larang": {
+      "title": "Mama Papa Larang",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--cinta-karena-cinta": {
+      "title": "Cinta Karena Cinta",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--bagaimana-kalau-aku-tidak-baik-baik-saja": {
+      "title": "Bagaimana Kalau Aku Tidak Baik-Baik Saja",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--putus-atau-terus": {
+      "title": "Putus atau Terus",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--jikalau-kau-cinta": {
+      "title": "Jikalau Kau Cinta",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--setengah-mati-merindu": {
+      "title": "Setengah Mati Merindu",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--sampai-kau-jadi-milikku": {
+      "title": "Sampai Kau Jadi Milikku",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "judika--hingga-akhir-waktu": {
+      "title": "Hingga Akhir Waktu",
+      "artists": [
+        "judika"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--kekasih-bayangan": {
+      "title": "Kekasih Bayangan",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--harus-terpisah": {
+      "title": "Harus Terpisah",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--setelah-kau-tiada": {
+      "title": "Setelah Kau Tiada",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--mencari-hati-yang-hilang": {
+      "title": "Mencari Hati Yang Hilang",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--kepastian": {
+      "title": "Kepastian",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--adalah-aku": {
+      "title": "Adalah Aku",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--salah-tapi-baik": {
+      "title": "Salah Tapi Baik",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--kamu-adalah": {
+      "title": "Kamu Adalah",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--luka-yang-kurindu": {
+      "title": "Luka yang Kurindu",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "cakra-khan--terlanjur-cinta": {
+      "title": "Terlanjur Cinta",
+      "artists": [
+        "cakra khan"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--pecinta-wanita": {
+      "title": "Pecinta Wanita",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--perempuanku": {
+      "title": "Perempuanku",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "acha-septriasa--my-heart": {
+      "title": "My Heart",
+      "artists": [
+        "irwansyah",
+        "acha septriasa"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--camelia": {
+      "title": "Camelia",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--bintang-hatiku": {
+      "title": "Bintang Hatiku",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--aku-bukan-pilihan": {
+      "title": "Aku Bukan Pilihan",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--kangen": {
+      "title": "Kangen",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--kuingin-selamanya": {
+      "title": "Kuingin Selamanya",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--cinta-di-ujung-jalan": {
+      "title": "Cinta Di Ujung Jalan",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--pencari-cinta-sejati": {
+      "title": "Pencari Cinta Sejati",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "irwansyah--hanya-kamu": {
+      "title": "Hanya Kamu",
+      "artists": [
+        "irwansyah"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--patah-hati": {
+      "title": "Patah Hati",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--kowe-lan-kenangan": {
+      "title": "Kowe Lan Kenangan",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--korban-janji": {
+      "title": "Korban Janji",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--perlahan": {
+      "title": "Perlahan",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--pingal": {
+      "title": "Pingal",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--widodari": {
+      "title": "Widodari",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--sanes": {
+      "title": "Sanes",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--nemen": {
+      "title": "Nemen",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--klebus": {
+      "title": "Klebus",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "guyonwaton--lungamu-ninggal-kenangan": {
+      "title": "Lungamu Ninggal Kenangan",
+      "artists": [
+        "guyonwaton"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--kartonyono-medot-janji": {
+      "title": "Kartonyono Medot Janji",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--sugeng-dalu": {
+      "title": "Sugeng Dalu",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--los-dol": {
+      "title": "Los Dol",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--widodari": {
+      "title": "Widodari",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--satru": {
+      "title": "Satru",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--klebus": {
+      "title": "Klebus",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--cundamani": {
+      "title": "Cundamani",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--kalih-welasku": {
+      "title": "Kalih Welasku",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--nemen": {
+      "title": "Nemen",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "denny-caknan--negoro-angin": {
+      "title": "Negoro Angin",
+      "artists": [
+        "denny caknan"
+      ],
+      "source": "seed"
+    },
+    "padi--kasih-tak-sampai": {
+      "title": "Kasih Tak Sampai",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--sobat": {
+      "title": "Sobat",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--mahadewi": {
+      "title": "Mahadewi",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--begitu-indah": {
+      "title": "Begitu Indah",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--semua-tak-sama": {
+      "title": "Semua Tak Sama",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--harmoni": {
+      "title": "Harmoni",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--menanti-sebuah-jawaban": {
+      "title": "Menanti Sebuah Jawaban",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--ternyata-cinta": {
+      "title": "Ternyata Cinta",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--sang-penghibur": {
+      "title": "Sang Penghibur",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "padi--hitam": {
+      "title": "Hitam",
+      "artists": [
+        "padi"
+      ],
+      "source": "seed"
+    },
+    "st-12--putri-iklan": {
+      "title": "Putri Iklan",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--p-u-s-p-a": {
+      "title": "P.U.S.P.A",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--jangan-pernah-berubah": {
+      "title": "Jangan Pernah Berubah",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--saat-terakhir": {
+      "title": "Saat Terakhir",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--aku-masih-sayang": {
+      "title": "Aku Masih Sayang",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--rasa-yang-tertinggal": {
+      "title": "Rasa Yang Tertinggal",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--cari-pacar-lagi": {
+      "title": "Cari Pacar Lagi",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--kebesaranmu": {
+      "title": "Kebesaranmu",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--isabella": {
+      "title": "Isabella",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "st-12--biarkan-jatuh-cinta": {
+      "title": "Biarkan Jatuh Cinta",
+      "artists": [
+        "st 12"
+      ],
+      "source": "seed"
+    },
+    "govinda--hal-hebat": {
+      "title": "Hal Hebat",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--bawa-aku-lari": {
+      "title": "Bawa Aku Lari",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--siapa-yang-pantas": {
+      "title": "Siapa Yang Pantas",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--tersimpan-hati": {
+      "title": "Tersimpan Hati",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--mau-kamu": {
+      "title": "Mau Kamu",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--rahasia-hati": {
+      "title": "Rahasia Hati",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--arah-yang-benar": {
+      "title": "Arah Yang Benar",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--ikhlas": {
+      "title": "Ikhlas",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--lupakan-saja": {
+      "title": "Lupakan Saja",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "govinda--cinta-yang-sempurna": {
+      "title": "Cinta Yang Sempurna",
+      "artists": [
+        "govinda"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--made-in-jakarta": {
+      "title": "Made in Jakarta",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--jiwa-yang-bersedih": {
+      "title": "Jiwa yang Bersedih",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--2001x": {
+      "title": "2001x",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--soflight": {
+      "title": "Soflight",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--warm-up": {
+      "title": "Warm Up",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--sialan": {
+      "title": "Sialan",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--tak-ada-ujungnya": {
+      "title": "Tak Ada Ujungnya",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--mimpi": {
+      "title": "Mimpi",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--senja": {
+      "title": "Senja",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "adrian-khalif--terang": {
+      "title": "Terang",
+      "artists": [
+        "adrian khalif"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--tak-ingin-usai": {
+      "title": "Tak Ingin Usai",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--tak-pantas-terluka": {
+      "title": "Tak Pantas Terluka",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--mengejar-matahari": {
+      "title": "Mengejar Matahari",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--lagu-untuk-hari-ini": {
+      "title": "Lagu Untuk Hari Ini",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--nikmati-saja": {
+      "title": "Nikmati Saja",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--jadi-kekasihku-saja": {
+      "title": "Jadi Kekasihku Saja",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--tergesa": {
+      "title": "Tergesa",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--damai": {
+      "title": "Damai",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--satu-satu": {
+      "title": "Satu-Satu",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "keisya-levronka--cerita-kita": {
+      "title": "Cerita Kita",
+      "artists": [
+        "keisya levronka"
+      ],
+      "source": "seed"
+    },
+    "green-day--boulevard-of-broken-dreams": {
+      "title": "Boulevard of Broken Dreams",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--basket-case": {
+      "title": "Basket Case",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--wake-me-up-when-september-ends": {
+      "title": "Wake Me Up When September Ends",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--21-guns": {
+      "title": "21 Guns",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--american-idiot": {
+      "title": "American Idiot",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--good-riddance-time-of-your-life": {
+      "title": "Good Riddance (Time of Your Life)",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--when-i-come-around": {
+      "title": "When I Come Around",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--holiday": {
+      "title": "Holiday",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--she": {
+      "title": "She",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "green-day--minority": {
+      "title": "Minority",
+      "artists": [
+        "green day"
+      ],
+      "source": "seed"
+    },
+    "oasis--wonderwall": {
+      "title": "Wonderwall",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--don-t-look-back-in-anger": {
+      "title": "Don't Look Back in Anger",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--champagne-supernova": {
+      "title": "Champagne Supernova",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--stop-crying-your-heart-out": {
+      "title": "Stop Crying Your Heart Out",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--stand-by-me": {
+      "title": "Stand by Me",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--live-forever": {
+      "title": "Live Forever",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--supersonic": {
+      "title": "Supersonic",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--slide-away": {
+      "title": "Slide Away",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--morning-glory": {
+      "title": "Morning Glory",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "oasis--some-might-say": {
+      "title": "Some Might Say",
+      "artists": [
+        "oasis"
+      ],
+      "source": "seed"
+    },
+    "george-benson--nothing-s-gonna-change-my-love-for-you": {
+      "title": "Nothing's Gonna Change My Love for You",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--the-greatest-love-of-all": {
+      "title": "The Greatest Love of All",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--give-me-the-night": {
+      "title": "Give Me the Night",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--on-broadway": {
+      "title": "On Broadway",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--in-your-eyes": {
+      "title": "In Your Eyes",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--turn-your-love-around": {
+      "title": "Turn Your Love Around",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--never-give-up-on-a-good-thing": {
+      "title": "Never Give Up on a Good Thing",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--breezin": {
+      "title": "Breezin'",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--love-x-love": {
+      "title": "Love x Love",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "george-benson--kisses-in-the-moonlight": {
+      "title": "Kisses in the Moonlight",
+      "artists": [
+        "george benson"
+      ],
+      "source": "seed"
+    },
+    "threesixty--sampai-nanti": {
+      "title": "Sampai Nanti",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--dewi": {
+      "title": "Dewi",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--bertahan": {
+      "title": "Bertahan",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--melangkah": {
+      "title": "Melangkah",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--terbang": {
+      "title": "Terbang",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--sendiri": {
+      "title": "Sendiri",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--rindu": {
+      "title": "Rindu",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--kembali": {
+      "title": "Kembali",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--jauh": {
+      "title": "Jauh",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "threesixty--temani": {
+      "title": "Temani",
+      "artists": [
+        "threesixty"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--biar-kita-jadi-kenangan": {
+      "title": "Biar Kita Jadi Kenangan",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--menunggu-kamu": {
+      "title": "Menunggu Kamu",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--sisa-rasa": {
+      "title": "Sisa Rasa",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--tetap-di-sini": {
+      "title": "Tetap Di Sini",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--tanpa-batas": {
+      "title": "Tanpa Batas",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--hilang": {
+      "title": "Hilang",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--satu-hati": {
+      "title": "Satu Hati",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--bertahan": {
+      "title": "Bertahan",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--luka-lama": {
+      "title": "Luka Lama",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "paul-aro--kisah-kita": {
+      "title": "Kisah Kita",
+      "artists": [
+        "paul aro"
+      ],
+      "source": "seed"
+    },
+    "zivilia--aisiteru-1": {
+      "title": "Aisiteru 1",
+      "artists": [
+        "zivilia"
+      ],
+      "source": "seed"
+    },
+    "zivilia--aisiteru-2": {
+      "title": "Aisiteru 2",
+      "artists": [
+        "zivilia"
+      ],
+      "source": "seed"
+    },
+    "zivilia--aisiteru-3": {
+      "title": "Aisiteru 3",
+      "artists": [
+        "zivilia"
+      ],
+      "source": "seed"
+    },
+    "ifan-seventeen--jangan-paksa-rindu": {
+      "title": "Jangan Paksa Rindu",
+      "artists": [
+        "ifan seventeen"
+      ],
+      "source": "seed"
+    }
+  }
+}
