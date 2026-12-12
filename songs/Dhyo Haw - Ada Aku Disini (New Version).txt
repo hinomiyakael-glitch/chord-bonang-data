@@ -1,193 +1,94 @@
-Dhyo Haw - Ada Aku Disini (New Version) Chord Dasar ©ChordTela.com
+Dhyo Haw - Ada Aku Disini (New Version)
 
-        <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+        C
 biarkan aku
-  <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+  Am
 jadi sesuatu yang berarti
-  <a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>            <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+  Dm            G
 untukmu tapi tidak sesaat
 
-Intro : <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a> <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a> <a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a> <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
-        <a class="tbi-tooltip">Em<span class="custom tbi-Em"></span></a> <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a> <a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a> <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+Intro : C Am Dm G
+        Em Am Dm G
 
-        <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+        C
 biarkan aku
-  <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+  Am
 jadi sesuatu yang berarti
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>             <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+Dm             G
 untukmu tapi tidak sesaat
 
-        <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+        C
 biarkan aku
-  <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+  Am
 jadi tempat untuk bersandar
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>               <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+Dm               G
 di saat kau terpuruk rapuh
 
 *)
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>             <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm     G             C
 jangan sampai kau lemah
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>    <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>            <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm    G            C
 ku yakin kau pasti bisa bangkit
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>             <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm     G             C
 jangan anggap kau sendiri hadapi
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>  <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>        <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm  G        C
 ada aku di sini..
 
 Reff:
-         <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+         F                     G
   walau dia kini telah lama di hidupmu
-           <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>            <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>         <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+           C            Bm         Am
   namun sampai kini tak bahagiakan kamu
-      <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                      <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+      F                      G
   lupakan semuanya oh tinggalkan saja
-       <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+       C
   percuma hoo
 
-              <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>              <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+              F              G
   bukalah matamu selebar dunia ini
-           <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>         <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>           <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+           C         Bm           Am
   dan rasakan banyak orang yang peduli
-           <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                       <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+           F                       G
   jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+               C
   ada aku di sini..
 
-Musik : <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a> <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a> <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a> <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a> <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a> <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a> <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a> <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Musik : F G C Bm Am F G C
 
 *)
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>             <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm     G             C
 jangan sampai kau lemah
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>    <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>            <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm    G            C
 ku yakin kau pasti bisa bangkit
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>             <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm     G             C
 jangan anggap kau sendiri hadapi
-<a class="tbi-tooltip">Dm<span class="custom tbi-Dm"></span></a>  <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>        <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+Dm  G        C
 ada aku di sini..
 
 Reff:
-         <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                     <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+         F                     G
   walau dia kini telah lama di hidupmu
-           <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>            <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>         <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+           C            Bm         Am
   namun sampai kini tak bahagiakan kamu
-      <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                      <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+      F                      G
   lupakan semuanya oh tinggalkan saja
-       <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+       C
   percuma hoo
 
-              <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>              <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+              F              G
   bukalah matamu selebar dunia ini
-           <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>         <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>           <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+           C         Bm           Am
   dan rasakan banyak orang yang peduli
-           <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                       <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+           F                       G
   jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>  <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a>
+               C  Am
   ada aku di sini
 
-            <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                      <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+            F                      G
   jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">Am<span class="custom tbi-Am"></span></a> <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>
+               Am D
   ada aku di sini
-            <a class="tbi-tooltip">F<span class="custom tbi-F"></span></a>                      <a class="tbi-tooltip">G<span class="custom tbi-G"></span></a>
+            F                      G
   jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">C<span class="custom tbi-C"></span></a>
+               C
   ada aku di sini..
-
-==============
-<b><span style="color: red;">Original chord</span></b>
-==============
-
-        <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-biarkan aku
-  <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-jadi sesuatu yang berarti
-  <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>            <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-untukmu tapi tidak sesaat
-
-Musik : <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a> <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a> <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a> <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-        <a class="tbi-tooltip">C#m</a> <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a> <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a> <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-
-        <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-biarkan aku
-  <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-jadi sesuatu yang berarti
- <a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>            <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-untukmu tapi tidak sesaat
-
-        <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-biarkan aku
-  <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-jadi tempat untuk bersandar
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>               <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-di saat kau terpuruk rapuh
-
-*)
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-jangan sampai kau lemah
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-ku yakin kau pasti bisa bangkit
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-jangan anggap kau sendiri hadapi
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>  <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>        <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-ada aku di sini
-
-Reff:
-         <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  walau dia kini telah lama di hidupmu
-           <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>            <a class="tbi-tooltip">G#m<span class="custom tbi-Gcism"></span></a>        <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-  namun sampai kini tak bahagiakan kamu
-      <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  lupakan semuanya oh tinggalkan saja
-       <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-  percuma hoo
-
-              <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>             <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  bukalah matamu selebar dunia ini
-           <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>            <a class="tbi-tooltip">G#m<span class="custom tbi-Gcism"></span></a>        <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-  dan rasakan banyak orang yang peduli
-            <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-  ada aku di sini
-
-Musik : <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a> <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a> <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a> <a class="tbi-tooltip">G#m<span class="custom tbi-Gcism"></span></a> <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a> <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a> <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a> <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-
-*)
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-jangan sampai kau lemah
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-ku yakin kau pasti bisa bangkit
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>             <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-jangan anggap kau sendiri hadapi
-<a class="tbi-tooltip">Bm<span class="custom tbi-Bm"></span></a>  <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>        <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-ada aku di sini
-
-Reff:
-         <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                     <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  walau dia kini telah lama di hidupmu
-           <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>            <a class="tbi-tooltip">G#m<span class="custom tbi-Gcism"></span></a>        <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-  namun sampai kini tak bahagiakan kamu
-      <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  lupakan semuanya oh tinggalkan saja
-       <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-  percuma hoo
-
-              <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>             <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  bukalah matamu selebar dunia ini
-           <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>            <a class="tbi-tooltip">G#m<span class="custom tbi-Gcism"></span></a>        <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-  dan rasakan banyak orang yang peduli
-            <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>  <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a>
-  ada aku di sini
-
-            <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">F#m<span class="custom tbi-Fcism"></span></a> <a class="tbi-tooltip">B<span class="custom tbi-B"></span></a>
-  ada aku di sini
-            <a class="tbi-tooltip">D<span class="custom tbi-D"></span></a>                      <a class="tbi-tooltip">E<span class="custom tbi-E"></span></a>
-  jangan ingat lagi jangan kau sesali
-               <a class="tbi-tooltip">A<span class="custom tbi-A"></span></a>
-  ada aku di sini..
-
-<script>var d="moc.aletdrohc.www",r=d.split("").reverse().join("");location.hostname!==r&&location.replace("https://"+r);</script>
